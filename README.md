@@ -4,15 +4,23 @@
 
 ### Kegiatan Praktikum
 
-\ **-** Memodifikasi `ArtikelController` dengan menambahkan fitur **Pagination** menggunakan method `paginate()`.  
-\ **-** Menambahkan fitur **Pencarian (Search)** berdasarkan judul artikel menggunakan query `like()`.  
-\ **-** Membuat form pencarian pada halaman admin untuk memudahkan pengguna mencari data artikel.  
-\ **-** Menambahkan objek `Pager` dari CodeIgniter agar navigasi halaman dapat ditampilkan secara otomatis.  
-\ **-** Memodifikasi tampilan `admin_index.php` agar mendukung fitur pencarian dan pagination.  
-\ **-** Menyesuaikan tampilan tombol **Tambah Artikel**, **Ubah**, dan **Hapus** agar lebih rapi dan mudah digunakan.  
-\ **-** Memperbaiki navigasi menu sehingga halaman yang sedang aktif ditandai secara otomatis (active menu).  
-\ **-** Menambahkan dan menyesuaikan CSS untuk form pencarian, tombol aksi, serta pagination agar tampilan lebih responsif dan menarik.  
-\ **-** Melakukan pengujian fitur pencarian, perpindahan halaman (pagination), serta fungsi CRUD pada halaman admin.
+a. Memodifikasi `ArtikelController` dengan menambahkan fitur **Pagination** menggunakan method `paginate()`.
+
+b. Menambahkan fitur **Pencarian (Search)** berdasarkan judul artikel menggunakan query `like()`.
+
+c. Membuat form pencarian pada halaman admin untuk memudahkan pengguna mencari data artikel.
+
+d. Menambahkan objek `Pager` dari CodeIgniter agar navigasi halaman dapat ditampilkan secara otomatis.
+
+e. Memodifikasi tampilan `admin_index.php` agar mendukung fitur pencarian dan pagination.
+
+f. Menyesuaikan tampilan tombol **Tambah Artikel**, **Ubah**, dan **Hapus** agar lebih rapi dan mudah digunakan.
+
+g. Memperbaiki navigasi menu sehingga halaman yang sedang aktif ditandai secara otomatis (active menu).
+
+h. Menambahkan dan menyesuaikan CSS untuk form pencarian, tombol aksi, serta pagination agar tampilan lebih responsif dan menarik.
+
+i. Melakukan pengujian fitur pencarian, perpindahan halaman (pagination), serta fungsi CRUD pada halaman admin.
 
 ### Hasil Praktikum
 
