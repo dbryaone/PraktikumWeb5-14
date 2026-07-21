@@ -4,8 +4,8 @@
 
 ### Kegiatan Praktikum
 
-\- **a.** Memodifikasi `ArtikelController` dengan menambahkan fitur **Pagination** menggunakan method `paginate()`.  
-\- **b.** Menambahkan fitur **Pencarian (Search)** berdasarkan judul artikel menggunakan query `like()`.  
+\**a.** Memodifikasi `ArtikelController` dengan menambahkan fitur **Pagination** menggunakan method `paginate()`.  
+\**b.** Menambahkan fitur **Pencarian (Search)** berdasarkan judul artikel menggunakan query `like()`.  
 \- **c.** Membuat form pencarian pada halaman admin untuk memudahkan pengguna mencari data artikel.  
 \- **d.** Menambahkan objek `Pager` dari CodeIgniter agar navigasi halaman dapat ditampilkan secara otomatis.  
 \- **e.** Memodifikasi tampilan `admin_index.php` agar mendukung fitur pencarian dan pagination.  
